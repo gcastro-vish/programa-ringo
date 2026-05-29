@@ -1,0 +1,13 @@
+[project]
+name = "programa-ringo"
+version = "0.1.0"
+description = "Sistema de finanças para alunos — Programa Ringo"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = ["pyinstaller>=6.0"]

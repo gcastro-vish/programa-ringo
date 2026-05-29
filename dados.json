@@ -1,0 +1,175 @@
+{
+  "alunos": [
+    {
+      "nome": "Adam",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Bruna",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Cloe",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "David",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Dhemian",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Eleazar",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Filipe",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Josué",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Joyce",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Ketlen",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Laura",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Luan",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Miguel",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Miquéias",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Milena",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Paula",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Pedro",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Radamés",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Rihanna",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Vitor",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Yasmin",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Yunnismar",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Ângelo",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Bernardo",
+      "saldo": 0.0,
+      "historico": []
+    },
+    {
+      "nome": "Alon",
+      "saldo": 0.0,
+      "historico": []
+    }
+  ],
+  "acoes": [
+    {
+      "descricao": "Ajudou colega",
+      "valor": 0.5
+    },
+    {
+      "descricao": "Participou da aula",
+      "valor": 0.1
+    },
+    {
+      "descricao": "Fez tarefa",
+      "valor": 0.25
+    },
+    {
+      "descricao": "Tirou 10 na prova",
+      "valor": 10.0
+    },
+    {
+      "descricao": "Fez trabalho",
+      "valor": 0.75
+    },
+    {
+      "descricao": "Participou do simulado",
+      "valor": 2.0
+    },
+    {
+      "descricao": "Interpretação de texto",
+      "valor": 1.5
+    },
+    {
+      "descricao": "Não fez tarefa",
+      "valor": -1.0
+    },
+    {
+      "descricao": "Interrompeu a aula",
+      "valor": -2.0
+    },
+    {
+      "descricao": "Bateu/ofendeu colega",
+      "valor": -2.0
+    },
+    {
+      "descricao": "Fez gracinha na sala",
+      "valor": -1.0
+    }
+  ]
+}
